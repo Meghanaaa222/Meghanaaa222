@@ -164,7 +164,7 @@ Currently expanding my knowledge in:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Meghanaaa222&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Meghanaaa222&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 
 </div>
 
