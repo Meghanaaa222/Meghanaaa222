@@ -8,7 +8,7 @@
 
 *Turning data into insights and ideas into intelligent solutions.*
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=808080&style=flat-square&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=meghanaaa222&color=808080&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
