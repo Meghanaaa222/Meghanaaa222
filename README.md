@@ -1,176 +1,205 @@
-# Hi, I'm Meghana M Poojari 
+<!-- ================= HEADER ================= -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Data+Science+Enthusiast;Machine+Learning+%7C+Deep+Learning;AI+%26+Data+Analytics;Turning+Data+Into+Insights" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:252525,100:555555&height=180&section=header&text=MEGHANA%20M%20POOJARI&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20MACHINE%20LEARNING%20%7C%20AI&descSize=13&descAlignY=58&animation=fadeIn" width="100%" />
 
-### Data Science | Machine Learning | Artificial Intelligence
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Data+Science+Graduate;Machine+Learning+Enthusiast;Deep+Learning+%7C+Artificial+Intelligence;Turning+Data+Into+Insights" alt="Animated introduction" />
 
-*Turning data into insights and ideas into intelligent solutions.*
+<br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=meghanaaa222&color=808080&style=flat-square&label=PROFILE+VIEWS)
+<a href="https://github.com/Meghanaaa222">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/meghana-m-879260253/">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:meghanampoojari2020@gmail.com">
+<img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## `$ whoami` — About Me
+## 01 / ABOUT ME
 
-I'm a **Data Science graduate** passionate about exploring data, building intelligent systems, and solving real-world problems through technology.
+I am a **Data Science graduate** with a background in Computer Science Engineering and a strong interest in building data-driven and intelligent solutions.
 
-- 🎓 M.Sc. Data Science — Manipal Academy of Higher Education
-- 💻 Background in Computer Science Engineering
-- 🔬 Former Research Data Science Intern at the Institute of Public Health, Bengaluru
-- 🤖 Interested in Machine Learning, Deep Learning, AI and Data Analytics
-- 📊 Experienced in statistical analysis, data cleaning and visualization
-- 🌱 Continuously learning and exploring emerging technologies
-- 🎯 Open to opportunities in Data Science, Data Analytics and AI.
+My experience includes working with real-world research datasets, statistical analysis, machine learning models, deep learning architectures and interactive dashboards.
+
+- **Education:** M.Sc. Data Science — Manipal Academy of Higher Education
+- **Undergraduate:** Computer Science Engineering — Rajarajeswari College of Engineering
+- **Internship:** Research Data Science Intern — Institute of Public Health, Bengaluru
+- **Interests:** Data Science, Machine Learning, Deep Learning and Artificial Intelligence
+- **Currently exploring:** Generative AI, Large Language Models and RAG
+- **Career interests:** Data Scientist, Data Analyst and AI/ML roles
 
 ---
 
-## `$ tech_stack` — Technical Skills
+## 02 / TECHNICAL SKILLS
 
-### Programming & Data Analysis
+### Programming Languages & Databases
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,r,mysql,html,css" />
-</p>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=python,r,mysql&theme=dark" alt="Python, R and MySQL" />
+</div>
 
-### Machine Learning & AI
+**Additional skills:** Advanced Excel, SQL and data manipulation.
+
+### Machine Learning & Artificial Intelligence
 
 - Machine Learning
 - Deep Learning
-- Convolutional Neural Networks (CNN)
-- Vision Transformers (ViT)
+- Convolutional Neural Networks
+- Vision Transformers
 - Transfer Learning
 - Natural Language Processing
 - Generative AI fundamentals
-- Statistical Analysis
+- Statistical Modelling
+- Classification and Predictive Analytics
 
 ### Frameworks & Libraries
 
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
-</p>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="PyTorch, TensorFlow and Scikit-learn" />
+</div>
 
-- Pandas, NumPy
+- Pandas
+- NumPy
 - Matplotlib
-- Scikit-learn
-- PyTorch, Torchvision
-- R Shiny
 - Astropy
+- Torchvision
+- R Shiny
 
 ### Tools & Platforms
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,azure,latex" />
-</p>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,azure,latex&theme=dark" alt="Git, GitHub, VS Code, Azure and LaTeX" />
+</div>
 
-- Advanced Excel
 - Google Colab
 - Jupyter Notebook
 - RStudio
+- Advanced Excel
 - Power BI
 
 ---
 
-## `$ featured_projects` — Featured Projects
+## 03 / FEATURED PROJECTS
 
-### 01. Automated Detection of Artefacts in Astronomical Images Using Deep Learning
+### PROJECT 01 — Astronomical Artefact Detection Using Deep Learning
 
 **M.Sc. Final Year Research Project**
 
-A comparative study of CNN and Vision Transformer architectures for detecting artefacts in astronomical images.
+A comparative study of Convolutional Neural Networks and Vision Transformer architectures for automated detection of artefacts in astronomical images.
 
-**Models explored:**
-- ResNet-18
-- EfficientNet-B0
-- ViT-Tiny
-- Swin-Tiny
+**Dataset**
+- ZTF labelled astronomical image dataset
+- 2,254 curated images
+- Binary classification and fine-grained classification
 
-**Key Highlights:**
-- Worked with labelled ZTF astronomical image data.
-- Developed binary and fine-grained classification models.
+**Architectures Evaluated**
+
+| Model | Application |
+|---|---|
+| ResNet-18 | CNN-based classification |
+| EfficientNet-B0 | Efficient image classification |
+| ViT-Tiny | Vision Transformer |
+| Swin-Tiny | Hierarchical Vision Transformer |
+
+**Key Contributions**
+- Developed binary artefact detection models.
 - Explored multimodal learning using observing-condition metadata.
-- Applied class-weighted loss to address class imbalance.
+- Extended the problem to fine-grained artefact classification.
+- Applied class-weighted loss to handle class imbalance.
+- Evaluated models using accuracy, precision, recall and F1-score.
 
-**Results:**
-- ResNet-18 achieved 98.23% binary classification accuracy.
-- Multimodal ResNet-18 achieved 99.12% accuracy.
-- Fine-grained classification achieved 94.69% accuracy.
+**Research Results**
+
+| Experiment | Accuracy |
+|---|---:|
+| ResNet-18 — Binary | 98.23% |
+| ResNet-18 — Multimodal | 99.12% |
+| Fine-grained classification | 94.69% |
 
 **Technologies:** Python, PyTorch, CNN, Vision Transformers, Astropy, Deep Learning.
 
-### 02. Public Health Data Analysis & Interactive Dashboards
+---
 
-**Research Data Science Internship — Institute of Public Health, Bengaluru**
+### PROJECT 02 — Public Health Data Analysis & Interactive Dashboards
 
-Worked on public health research datasets under the CTRITH project.
+**Research Data Science Internship | Institute of Public Health, Bengaluru**
 
-**Key Contributions:**
-- Processed THETA survey and NFHS-5 datasets.
-- Performed data cleaning, deduplication and quality checks.
+Worked on the CTRITH project, processing public health datasets and developing analytical tools to support research and data-driven decision-making.
+
+**Key Contributions**
+- Processed THETA survey and NFHS-5 datasets for Chamarajanagar.
+- Performed data cleaning, duplicate removal and quality checks.
 - Conducted weighted statistical analysis using R.
 - Developed interactive R Shiny dashboards.
-- Automated data quality checks for longitudinal child health datasets.
-- Worked on MDAT developmental assessment tracking and overdue visit identification.
+- Created automated data quality pipelines for longitudinal child health datasets.
+- Worked on MDAT developmental assessment tracking.
+- Identified overdue visits and implemented automated flagging.
+- Produced sector-level benchmarking reports.
 
-**Technologies:** R, R Shiny, SQL, Excel, Statistical Analysis, Data Visualization.
-
----
-
-## `$ github_activity` — GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=AAAAAA" />
-
-<img width="95%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=888888" />
-
-</div>
+**Technologies:** R, R Shiny, Statistical Analysis, Data Cleaning, Data Visualization, Excel.
 
 ---
 
-## `$ currently_learning`
+## 04 / WHAT I'M LEARNING
 
-- Generative AI and Large Language Models
+Currently expanding my knowledge in:
+
+- Generative Artificial Intelligence
+- Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
 - AI application development
 - Advanced Python and SQL
-- Practical machine learning applications
+- Practical Machine Learning applications
 
 ---
 
-## `$ connect_with_me`
+## 05 / GITHUB ACTIVITY
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-<img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000" />
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000" />
-</a>
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
-</a>
-
-<br/>
-
-**Let's connect, collaborate and build something meaningful!**
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Meghanaaa222&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 
 </div>
 
 ---
 
+## 06 / CONNECT WITH ME
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:555555&height=100&section=footer" width="100%" />
+**Interested in collaborating, learning and building meaningful projects?**
 
-*Thanks for visiting my profile! ⭐*
+<br/>
+
+<a href="https://github.com/Meghanaaa222">
+<img src="https://img.shields.io/badge/GitHub-Meghanaaa222-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
+</a>
+
+<a href="https://www.linkedin.com/in/meghana-m-879260253/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000" />
+</a>
+
+<a href="mailto:meghanampoojari2020@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000" />
+</a>
+
+<br/><br/>
+
+**Thank you for visiting my profile.**
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:555555,100:000000&height=100&section=footer" width="100%" />
 
 </div>
